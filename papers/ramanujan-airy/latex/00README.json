@@ -1,0 +1,49 @@
+{
+   "sources" : [
+      {
+         "usage" : "toplevel",
+         "filename" : "ramanujan_aq_airy_asymptotics.tex"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/README_computations.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/fixed_neighborhood_results.json"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/fixed_neighborhood_results.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/requirements.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/sw_kernel_results.json"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/sw_kernel_results.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/verify_fixed_neighborhood.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/verify_numerics.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/verify_sw_kernel.py"
+      }
+   ],
+   "spec_version" : 1,
+   "texlive_version" : "2025",
+   "process" : {
+      "compiler" : "pdflatex"
+   }
+}
